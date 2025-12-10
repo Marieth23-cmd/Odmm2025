@@ -1,5 +1,6 @@
 import { useTranslations } from 'next-intl';
 import { useEffect, useState } from 'react';
+import Image from 'next/image';
 
 export default function Etapas() {
     const [currentIndex, setCurrentIndex] = useState(0);
@@ -57,7 +58,7 @@ export default function Etapas() {
                                 opacity: 1
                             }}
                         >
-                            <img
+                            <Image
                                 src={logo.src}
                                 alt={logo.alt}
                                 loading="lazy"
